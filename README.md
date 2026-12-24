@@ -1,4 +1,4 @@
-# Desktop Cat Pet (PySide6)
+# Kinu the desktop cat
 
 A lightweight, pixel-art desktop cat built with **PySide6** that lives in a transparent, frameless, always-on-top window. Instead of switching animations at random, the cat runs on a small state machine driven by energy and user interaction.
 
